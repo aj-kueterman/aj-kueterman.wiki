@@ -31,3 +31,11 @@ Some setup notes, macOS only.
 * Request access to IE - `jcs000-ctx-ie` - via your Scrum master if you don't already
 * Open Citrix Workspace (or the web [landing page](https://citrix.kroger.com/Citrix/CitrixWeb/))
 * Open IE and navigate to `todo`
+
+### Dynatrace access
+
+Get your scrum master to request you Dynatrace access. The ones they request (at least within Samwise):
+
+* `jcs000-ctx-ie`
+* `jcs000-echo-svc-payments`
+* `jcs000-esbg-support-5236`
