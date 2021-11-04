@@ -30,3 +30,4 @@ Some setup notes, macOS only.
 * Download Citrix Workspace from Kroger Self Service
 * Request access to IE - `jcs000-ctx-ie` - via your Scrum master if you don't already
 * Open Citrix Workspace (or the web [landing page](https://citrix.kroger.com/Citrix/CitrixWeb/))
+* Open IE and navigate to `todo`
