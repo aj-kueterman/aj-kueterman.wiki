@@ -3,6 +3,7 @@ Links and other useful information about Support.
 ## Tools
 
 * [Echo Correlation ID lookup](https://echo.kroger.com/corrid/#/)
+* [Dynatrace](https://tgo745.dynatrace-managed.com/e/7571065c-f052-471e-a3d7-f99d529548bb/#usersearchoverview;gtf=-24h;gf=7052908052740142986)
 * [Beskar Support ticket lookup for macOS](https://github.com/krogertechnology/native-ios-banner-Beskar)
 
 ## Dashboards
