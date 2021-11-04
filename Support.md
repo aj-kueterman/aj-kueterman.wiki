@@ -5,7 +5,7 @@ Links and other useful information about Support.
 * [Echo Correlation ID lookup](https://echo.kroger.com/corrid/#/)
 
 ## Dashboards
-Dashboards and saved queries from [Echo](https://echo-digital.kroger.com/) that are helpful for troubleshooting.
+Dashboards and saved queries from [Echo](https://echo-digital.kroger.com/) or Grafana that are helpful for troubleshooting.
 
 ### Membership
 
