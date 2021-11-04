@@ -21,3 +21,12 @@ Dashboards and saved queries from [Echo](https://echo-digital.kroger.com/) or Gr
 ### Android Client
 
 * [Android Stats](http://10.139.116.122:3000/d/QiPlst77k/kroger-android?orgId=1)
+
+## Setup
+Some setup notes, macOS only.
+
+### P3 & P4 Support tickets
+
+* Download Citrix Workspace from Kroger Self Service
+* Request access to IE - `jcs000-ctx-ie` - via your Scrum master if you don't already
+* Open Citrix Workspace (or the web [landing page](https://citrix.kroger.com/Citrix/CitrixWeb/))
