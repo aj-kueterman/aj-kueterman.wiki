@@ -23,6 +23,10 @@ Dashboards and saved queries from [Echo](https://echo-digital.kroger.com/) or Gr
 
 * [Mobile Community Rewards Health](https://echo.kroger.com/kibana/app/dashboards#/view/47e2ec00-3dbc-11e8-9c4f-d771fbe53144?_g=(filters%3A!()%2CrefreshInterval%3A(pause%3A!t%2Cvalue%3A60000)%2Ctime%3A(from%3Anow-15m%2Cto%3Anow)))
 
+### Mobile Rewards
+
+* [Mobile Rewards Health](https://echo.kroger.com/kibana/app/dashboards#/view/AWHTiHErblIq2ttWIe6z?_g=(filters%3A!()%2CrefreshInterval%3A(pause%3A!t%2Cvalue%3A60000)%2Ctime%3A(from%3Anow-15m%2Cto%3Anow)))
+
 ### Android Client
 
 * [Android Stats](http://10.139.116.122:3000/d/QiPlst77k/kroger-android?orgId=1)
