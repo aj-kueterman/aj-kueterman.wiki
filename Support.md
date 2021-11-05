@@ -5,6 +5,7 @@ Links and other useful information about Support.
 * [Echo Correlation ID lookup](https://echo.kroger.com/corrid/#/)
 * [Dynatrace](https://tgo745.dynatrace-managed.com/e/7571065c-f052-471e-a3d7-f99d529548bb/#usersearchoverview;gtf=-24h;gf=7052908052740142986)
 * [Beskar Support ticket lookup for macOS](https://github.com/krogertechnology/native-ios-banner-Beskar)
+* [Infra Ticket lookup](http://infra.kroger.com/associate) (must open in IE through Citrix)
 
 ## Dashboards
 Dashboards and saved queries from [Echo](https://echo-digital.kroger.com/) or Grafana that are helpful for troubleshooting.
@@ -18,6 +19,10 @@ Dashboards and saved queries from [Echo](https://echo-digital.kroger.com/) or Gr
 * [Rewards Service Dashboard](https://echo.kroger.com/kibana/goto/538fec58a587e5357c2488c777ed3214)
 * [Rewards MSL errors](https://echo-digital.kroger.com/kibana/goto/6e376584b987583869655b85576e33c9)
 
+### Community Rewards
+
+* [Mobile Community Rewards Health](https://echo.kroger.com/kibana/app/dashboards#/view/47e2ec00-3dbc-11e8-9c4f-d771fbe53144?_g=(filters%3A!()%2CrefreshInterval%3A(pause%3A!t%2Cvalue%3A60000)%2Ctime%3A(from%3Anow-15m%2Cto%3Anow)))
+
 ### Android Client
 
 * [Android Stats](http://10.139.116.122:3000/d/QiPlst77k/kroger-android?orgId=1)
@@ -30,7 +35,8 @@ Some setup notes, macOS only.
 * Download Citrix Workspace from Kroger Self Service
 * Request access to IE - `jcs000-ctx-ie` - via your Scrum master if you don't already
 * Open Citrix Workspace (or the web [landing page](https://citrix.kroger.com/Citrix/CitrixWeb/))
-* Open IE and navigate to `todo`
+* Open IE and navigate to [http://infra.kroger.com/associate](http://infra.kroger.com/associate)
+* Choose the `APP-MWT-LoyaltyRewards` group
 
 ### Dynatrace access
 
