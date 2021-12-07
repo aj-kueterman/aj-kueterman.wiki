@@ -8,6 +8,10 @@ Links related to the Android project / git setup, etc.
 
 Git-related project links.
 
+## Fork
+
+[Fork](https://git-fork.com) is by far my favorite macOS git client. It has excellent diff tools and a very good Mac app feel. It's $50 for a license but has a very generous trial tier.
+
 ### Pre-Commit hooks
 
 One of the most useful tools in my git workflow is this git pre-commit hook with Jake's suggestion here to auto-fix commits that need lint-corrected.
