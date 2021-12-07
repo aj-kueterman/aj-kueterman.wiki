@@ -12,7 +12,7 @@ Git-related project links.
 
 One of the most useful tools in my git workflow is this git pre-commit hook with Jake's suggestion here to auto-fix commits that need lint-corrected.
 
-Put a file called `pre-commit` in the `kroger-android/.git/hooks` directory with the contents from of bash code below.
+Put a file called `pre-commit` in the `kroger-android/.git/hooks` directory with the contents of bash code below.
 
 > [9/13 11:13 AM] Williams, Jake (NonEmp)
 >     
