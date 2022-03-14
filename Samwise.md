@@ -7,7 +7,7 @@ Links and other useful information to share with the Samwise team developers.
 ## Boost
 
 * [Membership Experience in Stage](https://www-stage.kroger.com/membership/)
-* [Boost Content in AMP]()
+* [Boost Content in AMP](https://github.com/aj-kueterman/aj-kueterman/wiki/Boost-Content-in-AMP)
 
 ## Rewards
 
