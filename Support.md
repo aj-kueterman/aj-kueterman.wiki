@@ -7,6 +7,11 @@ Links and other useful information about Support.
 * [Beskar Support ticket lookup for macOS](https://github.com/krogertechnology/native-ios-banner-Beskar)
 * [Infra Ticket lookup](http://infra.kroger.com/associate) (must open in IE through Citrix)
 * [Kroger Customer Insights (KCI)](https://ecsb.kroger.com/kci/) 
+* Rancher
+  * https://rch-cdc-cxnonprod.kroger.com/
+  * https://rch-hdc-cxnonprod.kroger.com/
+  * https://rch-cdc-cxprod.kroger.com/
+  * https://rch-hdc-cxprod.kroger.com/
 
 ## Dashboards
 Dashboards and saved queries from [Echo](https://echo-digital.kroger.com/) or Grafana that are helpful for troubleshooting.
