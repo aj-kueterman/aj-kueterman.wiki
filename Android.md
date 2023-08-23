@@ -8,7 +8,7 @@ Links related to the Android project / git setup, etc.
 
 Git-related project links.
 
-## Fork
+### Fork
 
 [Fork](https://git-fork.com) is by far my favorite macOS git client. It has excellent diff tools and a very good Mac app feel. It's $50 for a license but has a very generous trial tier.
 
