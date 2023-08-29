@@ -39,6 +39,13 @@ Dashboards and saved queries from [Echo](https://echo-digital.kroger.com/) or Gr
 
 * [Android Stats](http://10.139.116.122:3000/d/QiPlst77k/kroger-android?orgId=1)
 
+## General Echo Logs
+
+### Rewards Apex
+
+* [Proxy Level](https://echo-digital.kroger.com/kibana/goto/c551a9bbb57e0df538c9dce4ee496385)
+* [Atlas (Apex) Level](https://echo-digital.kroger.com/kibana/goto/34eca09621f1cd2f1660c462cd471a5b)
+
 ## Setup
 Some setup notes, macOS only.
 
@@ -62,3 +69,4 @@ Get your scrum master to request you Dynatrace access. The ones they request (at
 
 * [Samwise Support Wiki](https://teams.microsoft.com/l/channel/19%3A473a90acdef248b59027fd55837123f6%40thread.tacv2/tab%3A%3A01123fdb-a586-4851-9e80-e330762526af?groupId=38307940-93df-4056-b643-00e79b4d486d&tenantId=8331e14a-9134-4288-bf5a-5e2c8412f074)
 * [P3/P4 Support](https://github.com/aj-kueterman/aj-kueterman/wiki/P3-&-P4-Support)
+* [Echo Getting Started Guides](https://confluence.kroger.com/confluence/display/DCI/General+how-to+Videos)
